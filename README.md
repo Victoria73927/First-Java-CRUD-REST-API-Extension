@@ -261,7 +261,7 @@ Screenshots of the tests are available in the `doc` folder.
 
 
 **Partner's contribution to my repository:**  
-[ADD MERGED PULL REQUEST LINK]
+https://github.com/Victoria73927/First-Java-CRUD-REST-API-Extension/pull/1
 
 
 
