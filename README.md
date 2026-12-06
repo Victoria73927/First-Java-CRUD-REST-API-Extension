@@ -222,6 +222,14 @@ This endpoint returns:
 
 The total number of customers is calculated dynamically from the application data.
 
+Example response:
+
+```json
+{
+  "totalCustomers": 1,
+  "contributorStudentId": "73505"
+}
+
 
 
 ## 8. Testing
